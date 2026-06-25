@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Start-Process \"C:\\\\Users\\\\priti\\\\OneDrive\\\\Desktop\\\\Financial literacy web\\\\index.html\")",
+      "Read(//c/Users/priti/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/b26d3a2c-960d-48a3-aa8f-0dcc174e3bfb/c4a09039-6764-421d-bbd2-4a80247afc22/skills/docx/**)",
+      "Bash(extract-text \"C:\\\\Users\\\\priti\\\\Downloads\\\\chapter3_ai_in_finance \\(1\\).docx\")",
+      "Bash(find / -iname \"extract-text*\")",
+      "Bash(ls scripts/office/)",
+      "Bash(python scripts/office/unpack.py \"C:\\\\Users\\\\priti\\\\Downloads\\\\chapter3_ai_in_finance \\(1\\).docx\" \"C:\\\\Users\\\\priti\\\\OneDrive\\\\Desktop\\\\unpacked_ch3\")",
+      "Bash(where pandoc *)",
+      "Bash(where python3 *)",
+      "Bash(where py *)",
+      "Bash(python3 scripts/office/unpack.py \"C:\\\\Users\\\\priti\\\\Downloads\\\\chapter3_ai_in_finance \\(1\\).docx\" \"C:\\\\Users\\\\priti\\\\OneDrive\\\\Desktop\\\\unpacked_ch3\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\priti\\\\OneDrive\\\\Desktop\\\\unpacked_ch3\")",
+      "Read(//c/Users/priti/OneDrive/Desktop/**)",
+      "Bash(unzip -o \"C:\\\\Users\\\\priti\\\\Downloads\\\\chapter3_ai_in_finance \\(1\\).docx\" -d .)",
+      "Bash(rm -rf \"C:\\\\Users\\\\priti\\\\OneDrive\\\\Desktop\\\\unpacked_ch3\")",
+      "Bash(node --check \"C:\\\\Users\\\\priti\\\\OneDrive\\\\Desktop\\\\Financial literacy web\\\\translations.js\")",
+      "Bash(node -e \"require\\('C:\\\\\\\\Users\\\\\\\\priti\\\\\\\\OneDrive\\\\\\\\Desktop\\\\\\\\Financial literacy web\\\\\\\\translations.js'\\)\")",
+      "Bash(python3 -c ' *)",
+      "Bash(mkdir -p \"C:\\\\Users\\\\priti\\\\OneDrive\\\\Desktop\\\\unpacked_ch4\")",
+      "Bash(unzip -o \"C:\\\\Users\\\\priti\\\\Downloads\\\\chapter4_investing_loans_wealth.docx\" -d .)",
+      "Bash(rm -rf \"C:\\\\Users\\\\priti\\\\OneDrive\\\\Desktop\\\\unpacked_ch4\")",
+      "Bash(grep -n \"^/\\\\* Research \\\\*/\" \"C:\\\\Users\\\\priti\\\\OneDrive\\\\Desktop\\\\Financial literacy web\\\\styles.css\")",
+      "Bash(curl -sL \"https://raw.githubusercontent.com/djaiss/mapsicon/master/all/in/1024.svg\" -o \"C:\\\\Users\\\\priti\\\\OneDrive\\\\Desktop\\\\india.svg\")",
+      "Bash(curl -sL \"https://api.github.com/repos/djaiss/mapsicon/contents/all\")",
+      "Bash(curl -sL \"https://api.github.com/repos/djaiss/mapsicon/contents/all/in\")",
+      "Bash(gh auth *)",
+      "mcp__Claude_in_Chrome__navigate",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "PowerShell(Start-Process \"https://app.netlify.com/drop\")",
+      "Bash(git --version)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git -c user.name=\"HerFinance\" -c user.email=\"herfinance@example.com\" commit -m \"Initial commit: HerFinance financial literacy toolkit\")"
+    ]
+  }
+}

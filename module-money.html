@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Understanding Your Money | HerFinance</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="module-page-header">
+  <div class="container">
+    <div class="module-header-top">
+      <a href="index.html#modules" class="back-link" data-i18n="back_link">&larr; Back to HerFinance</a>
+      <button class="lang-toggle" id="langToggle" type="button">EN / हिं</button>
+    </div>
+    <h1 data-i18n="m1_h1">&#128176; Understanding Your Money</h1>
+    <p data-i18n="m1_intro">Before you invest, before you plan, before you grow — you need to know where you stand. This module is your starting point: not about being perfect with money, but about getting honest with yourself.</p>
+  </div>
+</header>
+
+<main class="module-page-body">
+  <h2 data-i18n="m1_h2_1">Your Relationship with Money</h2>
+  <p data-i18n="m1_p_1">Most of us were never taught to talk about money growing up. As a result, many women arrive at adulthood with deep-seated beliefs that quietly run their financial lives: "Money is complicated, I'm not good with numbers." "I earn well but there's nothing left at the end of the month." "My husband handles all of that."</p>
+  <p data-i18n="m1_p_2">These are not character flaws — they are learned patterns, often passed down through generations. Shifting your money mindset doesn't mean pretending everything is fine. It means choosing to approach your finances with curiosity instead of fear, and deciding that understanding your money is an act of self-respect, not a burden.</p>
+  <div class="callout" data-i18n="m1_callout_1">In many households, women manage day-to-day spending but are left out of larger financial decisions. If that is your reality, this toolkit is for you. Your income, your savings, and your financial security matter — regardless of your household structure.</div>
+
+  <h2 data-i18n="m1_h2_2">Know Your Income — All of It</h2>
+  <p data-i18n="m1_p_3">Income is not just your salary. It is every rupee that enters your life:</p>
+  <ul>
+    <li data-i18n="m1_li_1"><strong>Take-home salary:</strong> your in-hand salary after PF deduction and TDS — not your CTC</li>
+    <li data-i18n="m1_li_2"><strong>Freelance or side income:</strong> tutoring, consulting, design work, content creation</li>
+    <li data-i18n="m1_li_3"><strong>Rental income:</strong> from any property you own that is rented out</li>
+    <li data-i18n="m1_li_4"><strong>Interest income:</strong> from savings accounts, fixed deposits, or recurring deposits</li>
+    <li data-i18n="m1_li_5"><strong>One-time inflows:</strong> bonuses, tax refunds, gifts received</li>
+  </ul>
+  <p data-i18n="m1_p_4">If you share finances with a partner, it is still valuable to track your personal income separately. Financial independence begins with knowing your own number.</p>
+
+  <h2 data-i18n="m1_h2_3">Know Your Expenses</h2>
+  <p data-i18n="m1_p_5">Looking at where your money actually goes can feel confronting — that's normal. The goal isn't to judge yourself, it's simply to see clearly.</p>
+  <ul>
+    <li data-i18n="m1_li_6"><strong>Fixed expenses:</strong> rent or home loan EMI, school fees, insurance premiums, subscriptions</li>
+    <li data-i18n="m1_li_7"><strong>Variable necessities:</strong> groceries, utilities, transport, medicines and healthcare</li>
+    <li data-i18n="m1_li_8"><strong>Lifestyle expenses:</strong> eating out, food delivery, clothing and beauty, entertainment</li>
+    <li data-i18n="m1_li_9"><strong>Irregular expenses:</strong> festival shopping, wedding gifts, car servicing, annual renewals</li>
+  </ul>
+  <div class="callout" data-i18n="m1_callout_2">Try this: open your UPI app and look at last month's transactions. Every payment tells a story. Go through them without judgement — just notice.</div>
+
+  <h2 data-i18n="m1_h2_4">The 50/30/20 Rule — Adapted for Real Life</h2>
+  <p data-i18n="m1_p_6">50% of your take-home income to <strong>Needs</strong> (rent, groceries, EMIs, utilities, transport), 30% to <strong>Wants</strong> (dining out, shopping, entertainment), and 20% to <strong>Savings and investments</strong> (emergency fund, mutual funds, FDs, debt repayment beyond minimum).</p>
+  <p data-i18n="m1_p_7">If you live in a high-rent city, needs can easily take 60%. That's okay — the rule is a guide, not a law. If your needs genuinely take 60%, work with 60/20/20. The most important number to protect, no matter what, is your savings percentage.</p>
+  <div class="callout" data-i18n="m1_callout_3"><strong>Example:</strong> Priya earns ₹60,000 take-home in Bengaluru. Rent ₹22,000, groceries and utilities ₹10,000, transport ₹3,000 — about 58% on needs. She still puts ₹12,000 (20%) into savings and SIPs. Not the textbook split, but it works for her life.</div>
+
+  <div class="widget-card" id="budgetWidget">
+    <h4 class="widget-title">Try It: Build Your Own Budget Split</h4>
+    <p class="widget-sub">Enter your income and drag the sliders. They'll always add up to 100% — move one, and the others adjust automatically.</p>
+    <label class="widget-label">Monthly take-home income
+      <input type="number" id="budgetIncome" value="50000" min="0" step="500">
+    </label>
+
+    <div class="slider-row">
+      <span class="slider-label needs-dot">Needs <strong id="needsPct">50</strong>%</span>
+      <input type="range" id="needsSlider" min="0" max="100" value="50">
+    </div>
+    <div class="slider-row">
+      <span class="slider-label wants-dot">Wants <strong id="wantsPct">30</strong>%</span>
+      <input type="range" id="wantsSlider" min="0" max="100" value="30">
+    </div>
+    <div class="slider-row">
+      <span class="slider-label savings-dot">Savings <strong id="savingsPct">20</strong>%</span>
+      <input type="range" id="savingsSlider" min="0" max="100" value="20">
+    </div>
+
+    <div class="budget-bar">
+      <div class="budget-bar-segment needs-segment" id="needsBar" style="width:50%"></div>
+      <div class="budget-bar-segment wants-segment" id="wantsBar" style="width:30%"></div>
+      <div class="budget-bar-segment savings-segment" id="savingsBar" style="width:20%"></div>
+    </div>
+
+    <div class="budget-amounts">
+      <span class="needs-dot">Needs<br><strong id="needsAmt">₹0</strong></span>
+      <span class="wants-dot">Wants<br><strong id="wantsAmt">₹0</strong></span>
+      <span class="savings-dot">Savings<br><strong id="savingsAmt">₹0</strong></span>
+    </div>
+
+    <p class="widget-tip" id="budgetTip"></p>
+  </div>
+
+  <h2 data-i18n="m1_h2_5">Building a Budget That Actually Works</h2>
+  <p data-i18n="m1_p_8">A budget is not a punishment — it's simply a plan for your money, telling it where to go before the month begins instead of wondering where it went after.</p>
+  <p data-i18n="m1_p_9"><strong>The Envelope Method:</strong> divide your money into categories at the start of the month. Digitally, this means transferring set amounts to different accounts or setting spending limits in your banking app. Once an envelope is empty, spending in that category stops.</p>
+  <p data-i18n="m1_p_10"><strong>Planning for irregular expenses:</strong> take your annual irregular expenses and divide them by 12. Set that amount aside every month into a separate account. If you'll spend ₹24,000 on festivals and travel over the year, set aside ₹2,000 a month — when Diwali comes, the money is already there.</p>
+  <p data-i18n="m1_p_11">If you go over budget one month, don't abandon the whole plan. Look at what happened, adjust, and start fresh next month. A budget is a living document, not a verdict.</p>
+
+  <h2 data-i18n="m1_h2_6">Starting to Save — Before You're Ready</h2>
+  <p data-i18n="m1_p_12">"I will save once I earn more" is one of the most expensive sentences in personal finance, because when the raise comes, lifestyle usually expands to meet it. The best time to start saving is now, with whatever you have — because of compound interest.</p>
+  <div class="callout" data-i18n="m1_callout_4"><strong>The magic of compounding:</strong> Reema starts saving ₹2,000 a month at age 25, at an average return of 7% per year. By age 45, she has invested ₹4.8 lakh of her own money — but her total savings grew to approximately ₹10.4 lakh. Her money more than doubled without her doing anything extra.</div>
+
+  <div class="widget-card jar-widget">
+    <h4 class="widget-title">Watch Your Savings Jar Fill Up</h4>
+    <p class="widget-sub">Adjust how much you save each month and for how long — watch the jar fill in real time.</p>
+    <div class="jar-controls">
+      <label>Monthly savings ₹
+        <input type="number" id="jarMonthly" value="2000" min="0" step="100">
+      </label>
+      <label>Number of months <strong id="jarMonthsVal">12</strong>
+        <input type="range" id="jarMonths" min="1" max="60" value="12">
+      </label>
+    </div>
+    <div class="jar">
+      <div class="jar-neck"></div>
+      <div class="jar-liquid" id="jarLiquid"></div>
+    </div>
+    <p class="widget-total">Total saved: <strong id="jarTotal">₹0</strong></p>
+  </div>
+
+  <p data-i18n="m1_p_13"><strong>Pay yourself first:</strong> set up an auto-transfer on the day your salary arrives, moving your savings amount to a separate account before you do anything else. What you don't see, you don't spend.</p>
+  <p data-i18n="m1_p_14"><strong>Build your emergency fund first:</strong> 3 to 6 months of monthly expenses, kept in an easily accessible account — a high-interest savings account, a liquid mutual fund, or a short-term fixed deposit. The goal is not high returns, it's access within 24 to 48 hours.</p>
+
+  <div class="widget-card" id="efWidget">
+    <h4 class="widget-title">Emergency Fund Calculator</h4>
+    <p class="widget-sub">See exactly how close you are to a full safety net, and how long it'll take to get there.</p>
+    <div class="widget-grid">
+      <label>Monthly expenses ₹ <input type="number" id="efExpenses" value="30000" min="0" step="500"></label>
+      <label>Target coverage <strong id="efMonthsTargetVal">6</strong> months
+        <input type="range" id="efMonthsTarget" min="3" max="6" value="6">
+      </label>
+      <label>Already saved ₹ <input type="number" id="efSaved" value="0" min="0" step="500"></label>
+      <label>Monthly contribution ₹ <input type="number" id="efContribution" value="5000" min="0" step="500"></label>
+    </div>
+    <div class="progress-track"><div class="progress-fill" id="efProgressFill"></div></div>
+    <p class="widget-tip" id="efResultText"></p>
+  </div>
+
+  <h2 data-i18n="m1_h2_7">Your Net Worth — A Simple Snapshot</h2>
+  <p data-i18n="m1_p_15"><strong>Net Worth = What You Own (Assets) − What You Owe (Liabilities)</strong></p>
+  <ul>
+    <li data-i18n="m1_li_10"><strong>Assets:</strong> cash and bank balance, FDs and RDs, gold at market value, EPF balance, mutual funds and stocks, property</li>
+    <li data-i18n="m1_li_11"><strong>Liabilities:</strong> home loan outstanding, personal loan outstanding, full credit card dues, money borrowed from family or friends</li>
+  </ul>
+  <p data-i18n="m1_p_16">If your net worth is negative or very low, that is not a reason for shame. It is information — your starting line, not your finish line. Track it every six months and you will begin to see it move.</p>
+
+  <h2>Saving with a Variable Income</h2>
+  <p>Freelance, commission-based, or gig income changes every month — which makes "just save 20%" feel abstract. Enter six months of real (or estimated) earnings below and see exactly what a consistent savings percentage means in rupees, month by month.</p>
+
+  <div class="widget-card" id="incomeWidget">
+    <h4 class="widget-title">Try It: Your Variable Income, Six Months</h4>
+    <div class="income-inputs" id="incomeInputs">
+      <label>Month 1 <input type="number" class="income-month" value="32000" min="0" step="500"></label>
+      <label>Month 2 <input type="number" class="income-month" value="48000" min="0" step="500"></label>
+      <label>Month 3 <input type="number" class="income-month" value="21000" min="0" step="500"></label>
+      <label>Month 4 <input type="number" class="income-month" value="55000" min="0" step="500"></label>
+      <label>Month 5 <input type="number" class="income-month" value="38000" min="0" step="500"></label>
+      <label>Month 6 <input type="number" class="income-month" value="29000" min="0" step="500"></label>
+    </div>
+    <label class="widget-label">Savings percentage <strong id="incomePctVal">20</strong>%
+      <input type="range" id="incomePct" min="5" max="40" value="20">
+    </label>
+    <div class="income-chart" id="incomeChart"></div>
+    <p class="widget-total">Total saved over 6 months: <strong id="incomeTotalSaved">₹0</strong></p>
+  </div>
+
+  <h2 data-i18n="m1_h2_8">Try It Yourself</h2>
+  <p data-i18n="m1_p_17">Ready to put this into practice? Head back to the toolkit and fill out the <strong>My Money Map</strong> activity — your personal income reality check, expense audit, budget blueprint, and net worth snapshot.</p>
+</main>
+
+<div class="module-page-footer">
+  <a href="index.html#activities" class="btn btn-gold" data-i18n="m1_footer_btn">Go to My Money Map Activity</a>
+</div>
+
+<script src="translations.js"></script>
+<script src="module-money.js"></script>
+</body>
+</html>
